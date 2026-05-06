@@ -1,0 +1,30 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build / cache
+bin/
+obj/
+build/
+dist/
+temp/
+tmp/
+Library/
+Logs/
+DerivedDataCache/
+
+# Node / Python / misc
+node_modules/
+__pycache__/
+*.pyc
+*.log
+
